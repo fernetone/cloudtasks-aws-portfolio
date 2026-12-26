@@ -457,10 +457,10 @@ A consulta de ações antigas do LocalStack devolveu ações de outra execução
 
 ### Operação após esta entrega
 
-Nenhuma cópia ou correção manual é necessária: o projeto foi aplicado na máquina. Para conferir novamente, a partir de qualquer pasta:
+Nenhuma cópia ou correção manual é necessária: o projeto foi aplicado na máquina. Para conferir novamente, a partir da raiz do projeto:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Users\barro\Downloads\cloudtasks-aws\scripts\localstack\test-cicd.ps1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\scripts\localstack\test-cicd.ps1"
 ```
 
 Resultado esperado: execução nativa Succeeded, Source/Build/Deploy Succeeded, artifact/hash/digest corretos, 2/2 tasks e targets saudáveis e CRUD HTTPS/RDS aprovado. Se houver uma nova sessão LocalStack, os recursos precisam ser reconstruídos antes de usar metadados dessa sessão anterior.
